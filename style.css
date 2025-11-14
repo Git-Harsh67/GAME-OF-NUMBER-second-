@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #c494f1;
+}
+#header {
+    text-align: center;
+    color: #ffffff;
+    margin-top: 50px;
+    font-size: 50px;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:70vh;
+}
+.cont{
+    text-align: center;
+}
+.player{
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+.score{
+    font-size: 25px;
+    padding-bottom: 20px; 
+}
+.rollBtn{
+height: 35px;
+width: 70px;
+}
+#container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #dbcce9 ;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px;
+    width: 350px;
+    height: 250px;
+    padding: 20px 30px;
+    gap: 30px 55px;
+}
+#win-reset-cont{
+    text-align: center;
+}
+#winner{
+    font-size: 23px;
+    padding: 10px 0px;
+
+}
+.resetBtn{
+    padding: 5px 10px;
+    /* border-style: none; */
+    border: 1px solid;
+    height: 35px;
+    width: 140px;
+    border-radius: 6px;
+    background-color: #e6764a;
+
+}
